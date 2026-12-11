@@ -1,19 +1,12 @@
-# KOPKABRI Mobile Demo — Static Site
+# KOPKABRI Mobile Demo — Logo Update
 
-This is a public, static demonstration only.
+Static demonstration only. Synthetic sample data. No backend, API, authentication, database, member records, or payment processing.
 
-- Entry point: `index.html`
-- Synthetic sample data only.
-- No backend, API, authentication, database, member records, or payment processing.
-- Changes are held in browser memory and reset on reload.
-- Do not add production credentials, secrets, or real member data.
+## Publish
+Upload/replace `index.html` and add the two files under `assets/` to the existing public repository `kopkabri-mobile-demo` on branch `main`. Keep the repository's GitHub Pages source set to `main` / `/(root)`.
 
-## Render Static Site deployment
+- `index.html` — demo entry point with official KOKABRI logo in login and header.
+- `assets/kopkabri-logo-full.png` — full logo.
+- `assets/kopkabri-logo-mark.png` — emblem for the header.
 
-Create a **Static Site** from a Git repository containing this directory.
-- Build command: leave empty
-- Publish directory: `.`
-- No environment variables are required.
-
-After deployment, test the public URL from a second phone in Chrome.
-This demo must remain separate from the KOPKABRI production repository and services.
+Do not upload production credentials, secrets, or real member data.
